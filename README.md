@@ -59,8 +59,7 @@ Me chamo Bruno Henrique e sou estudante de Ciência da Computação na CESAR Sch
     title="C"
     width="30px" 
     style="padding-right: 10px;" 
-    src="./src/c-icon"
-/>
+    src="./src/c-icon.png"
 />
 <img 
     align="left" 
