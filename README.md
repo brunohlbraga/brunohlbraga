@@ -6,7 +6,7 @@
 
 #
 
-Me chamo **Bruno Henrique** e sou estudante de **Ciência da Computação** na [CESAR School](https://www.cesar.school/). Sou apaixonado por **tecnologia** e **hardware**, além de curtir muito **música**, **livros** e **jogos** no meu tempo livre.
+Me chamo **Bruno Henrique** e sou estudante de **Ciência da Computação** na [CESAR School](https://www.cesar.school/). Sou apaixonado por **tecnologia** e **hardware**, além de curtir muito **música**, **livros** e **jogos** no meu tempo livre. Buscando sempre melhorar e aprender cada vez mais.
 
 Principais áreas de interesse:
 - **Engenharia de software**
