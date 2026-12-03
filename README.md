@@ -6,8 +6,7 @@
 
 #
 
-Me chamo Bruno Henrique. Atualmente curso Ciência da Computação na CESAR School. Sou apaixonado por tecnologia, curioso sobre Hardware e compartilho meu conhecimento através do
-meu canal no YouTube "[PauloDev](https://www.youtube.com/@paulopontodev)".
+Me chamo Bruno Henrique e sou estudante de Ciência da Computação na CESAR School. Sou apaixonado por tecnologia e hardware, além de curtir muito música, livros e jogos no meu tempo livre. Tenho grande interesse em engenharia de software e game dev, buscando sempre melhorar e aprender cada vez mais.
  
 #
 
