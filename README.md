@@ -6,7 +6,11 @@
 
 #
 
-Me chamo Bruno Henrique e sou estudante de Ciência da Computação na CESAR School. Sou apaixonado por tecnologia e hardware, além de curtir muito música, livros e jogos no meu tempo livre. Tenho grande interesse em engenharia de software e game dev, buscando sempre melhorar e aprender cada vez mais.
+Me chamo **Bruno Henrique** e sou estudante de **Ciência da Computação** na [CESAR School](https://www.cesar.school/). Sou apaixonado por **tecnologia** e **hardware**, além de curtir muito **música**, **livros** e **jogos** no meu tempo livre.
+
+Principais áreas de interesse:
+- **Engenharia de software**
+- **Game dev**
  
 #
 
