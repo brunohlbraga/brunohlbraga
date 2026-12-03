@@ -10,7 +10,7 @@ Me chamo Bruno Henrique e sou estudante de Ciência da Computação na CESAR Sch
  
 #
 
-<img align="right" alt="" height="190px" src="./src/study.gif">
+<img align="right" alt="" height="190px" src="./src/nhk.gif">
 
 <h3 align="left">Connect with me!</h3>
 
